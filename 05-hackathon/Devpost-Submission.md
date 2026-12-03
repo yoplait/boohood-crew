@@ -2,7 +2,7 @@
 
 **English** · [Español](Devpost-Submission.es.md)
 
-Category: the BooHood project stays in **Costume Contest**. This entry targets the **Best Kiro Crew App** bonus prize.
+How it is submitted: this is not a separate Devpost entry. It is part of the BooHood submission (category **Costume Contest**), which selects the **Best Kiro Crew App** bonus prize and gives this repository's URL with this text as the Crew app write-up. Both repositories belong to the same GitHub account (`yoplait`), as the rules require.
 
 ## Links
 

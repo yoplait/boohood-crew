@@ -116,7 +116,8 @@ Tests: 39 Vitest tests, including fast-check properties for determinism, monoton
 ## Related
 
 - BooHood app: https://boohood.app · repo https://github.com/yoplait/boohood
-- Demo video: https://youtu.be/dyiEdwDXEoA
+- Demo video (real run in Kiro Crew): [05-hackathon/video/BooHood-Event-Crew-demo.mp4](05-hackathon/video/BooHood-Event-Crew-demo.mp4)
+- BooHood demo video: https://youtu.be/dyiEdwDXEoA
 
 ## License
 

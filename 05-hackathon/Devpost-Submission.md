@@ -8,7 +8,8 @@ Category: the BooHood project stays in **Costume Contest**. This entry targets t
 
 - Repository (MIT): https://github.com/yoplait/boohood-crew
 - BooHood app: https://boohood.app · repo https://github.com/yoplait/boohood
-- Demo video: https://youtu.be/dyiEdwDXEoA
+- Demo video (real run in Kiro Crew): [video/BooHood-Event-Crew-demo.mp4](video/BooHood-Event-Crew-demo.mp4). Replace with the YouTube link once uploaded.
+- BooHood demo video: https://youtu.be/dyiEdwDXEoA
 
 ## Tagline
 

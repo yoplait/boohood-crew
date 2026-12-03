@@ -16,3 +16,6 @@ coverage/
 05-hackathon/video/build/
 05-hackathon/video/voice/
 scripts/**/__pycache__/
+
+# Local scratch output from the agent (never commit)
+.tmp-local/

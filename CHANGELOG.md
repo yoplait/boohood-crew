@@ -6,12 +6,13 @@ _Conventional Commits, newest day first; within each day: Features, Fixes, Docum
 
 Each **`v*`** tag is a semver release; the date is the tagged commit's date.
 
+- **`v0.1.2`** — 2026-12-03
 - **`v0.1.1`** — 2026-12-03
 - **`v0.1.0`** — 2026-12-03
 
 ## 2026-12-03
 
-_Release(s) tagged on this date: `v0.1.1`, `v0.1.0`_
+_Release(s) tagged on this date: `v0.1.2`, `v0.1.1`, `v0.1.0`_
 
 ### Features
 - BooHood Event Crew native Kiro Crew app MVP (`ec28535`)
@@ -32,15 +33,29 @@ _Release(s) tagged on this date: `v0.1.1`, `v0.1.0`_
 - marketing: social card, square post and story from real captures (`788f5b6`)
 - record the real run, align design labels with the UI, close spec tasks (`429eb8d`)
 - link this app's demo video and keep the BooHood video as related (`7e81c48`)
+- video: link the published YouTube demo and align social posts with the recorded run (`b929c73`)
+- video: link the published YouTube demo (#7) (`66ab051`)
+
+### Tests
+- smoke: load the installed app in the real dashboard without running agents (`3180217`)
 
 ### Chores
 - release: add VERSION, version sync, changelog generator and release make targets (`0c20355`)
 - kiro: guard-shell, bilingual docs and safety-critical hooks (`92c7790`)
 - flow: release flow, project folders and real-use media (#2) (`df05c8d`)
 - flow: promote dev to main (#3) (`8304bbd`)
+- deps: bump the actions group with 4 updates (`d80d9c8`)
+- release: bump version to 0.1.2 (`7fc53c2`)
+- flow: sync main into dev (#6) (`20db670`)
+- deps: bump the actions group with 4 updates (#4) (`ed1103f`)
+- flow: promote dev to main (#9) (`4e41705`)
 
 ### CI
 - git flow CI, changelog and GitHub Release workflows, PR template, CODEOWNERS and Dependabot (`cdca3b9`)
+
+### Build
+- deps: upgrade TypeScript 7, Vite 8, Vitest 5, fast-check 4 and plugin-react 6, rebuild the bundle (`1c0eb33`)
+- deps: upgrade the UI toolchain and rebuild the bundle (#8) (`e1f25b0`)
 
 ### Other
 - Initial commit (`ae4fba3`)

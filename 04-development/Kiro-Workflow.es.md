@@ -2,7 +2,7 @@
 
 [English](Kiro-Workflow.md) · **Español**
 
-BooHood Event Crew se construyó con specs primero en el IDE de Kiro: requisitos, después diseño, después tareas y después código, con ficheros de steering y hooks que mantienen al agente dentro de las reglas. El concepto y el brief se prepararon con ChatGPT (ver [PROVENANCE.es.md](../PROVENANCE.es.md)).
+BooHood Event Crew se construyó con specs primero en el IDE de Kiro: requisitos, después diseño, después tareas y después código, con ficheros de steering y hooks que mantienen al agente dentro de las reglas. El concepto y el brief se prepararon con ChatGPT (ver [PROVENANCE.es.md](../PROVENANCE.es.md)). Los prompts que se le dieron a Kiro están en [KIRO-PROMPT.md](KIRO-PROMPT.md) (en inglés, con las citas originales en español).
 
 ## 1. Specs
 

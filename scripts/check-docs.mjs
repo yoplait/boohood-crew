@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // Every public *.md has a *.es.md sibling (and vice versa), each links to the
-// other at the top, and relative links resolve. Specs, steering, skills, the
-// Devpost submission (English required by the hackathon) and CHANGELOG.md are English only.
+// other at the top, and relative links resolve. Specs, steering, skills and the
+// files in ENGLISH_ONLY are English only.
 import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs'
 import { dirname, join, relative, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
@@ -9,7 +9,8 @@ import { fileURLToPath } from 'node:url'
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..')
 const SKIP_DIRS = new Set(['node_modules', '.git', '.kiro', 'skills', 'dist', '.github'])
 // CHANGELOG.md is generated from English commit subjects.
-const ENGLISH_ONLY = new Set(['DEVPOST-SUBMISSION.md', 'Devpost-Submission.md', 'CHANGELOG.md'])
+// Same English-only set as BooHood (see .kiro/steering/structure.md).
+const ENGLISH_ONLY = new Set(['CHANGELOG.md', 'AGENTS.md', 'KIRO-PROMPT.md', 'Project-Story.md'])
 const files = []
 const walk = (d) => {
   for (const n of readdirSync(d)) {

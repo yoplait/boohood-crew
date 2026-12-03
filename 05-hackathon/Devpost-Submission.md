@@ -1,5 +1,7 @@
 # Devpost submission: BooHood Event Crew
 
+**English** · [Español](Devpost-Submission.es.md)
+
 Category: the BooHood project stays in **Costume Contest**. This entry targets the **Best Kiro Crew App** bonus prize.
 
 ## Links

@@ -71,4 +71,11 @@ sequenceDiagram
 | `ui/src/lib/crew.ts`, `crewRunner.ts` | Orquestación y runner del chat de Crew |
 | `ui/src/App.tsx` | La página |
 
+## Archivos de esta carpeta
+
+| Archivo | Contenido |
+| --- | --- |
+| [architecture.svg](architecture.svg) / [architecture.png](architecture.png) | El diagrama de arriba (PNG generado a partir del SVG) |
+| [themes.example.json](themes.example.json) | Los ocho temas de temporada, exportados de `ui/src/lib/themes.ts` |
+
 Más detalle: [docs/architecture.es.md](../docs/architecture.es.md), [flujo de agentes](../docs/agent-workflow.es.md) y la spec de diseño de Kiro [.kiro/specs/event-crew/design.md](../.kiro/specs/event-crew/design.md).

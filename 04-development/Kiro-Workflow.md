@@ -2,7 +2,7 @@
 
 **English** · [Español](Kiro-Workflow.es.md)
 
-BooHood Event Crew was built spec-first in the Kiro IDE: requirements, then design, then tasks, then code, with steering files and hooks keeping the agent inside the rules. The concept and brief were prepared with ChatGPT (see [PROVENANCE.md](../PROVENANCE.md)).
+BooHood Event Crew was built spec-first in the Kiro IDE: requirements, then design, then tasks, then code, with steering files and hooks keeping the agent inside the rules. The concept and brief were prepared with ChatGPT (see [PROVENANCE.md](../PROVENANCE.md)). The prompts given to Kiro are in [KIRO-PROMPT.md](KIRO-PROMPT.md).
 
 ## 1. Specs
 

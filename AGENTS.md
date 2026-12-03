@@ -1,0 +1,11 @@
+# Contributing to BooHood Event Crew
+
+- Start with the [app spec](.kiro/specs/event-crew/requirements.md) and pick a task from its [tasks](.kiro/specs/event-crew/tasks.md). Release, folder and media work lives in [.kiro/specs/release-and-marketing](.kiro/specs/release-and-marketing/requirements.md). Update the design and acceptance criteria when behavior changes.
+- This is a Kiro Crew app. `app.json`, `agents/`, `skills/` and `ui/` must stay at the repository root because the manifest paths are relative to it. Follow the documented app format only (https://kiro.dev/docs/crew/apps/) and check the host's `kirocrew-app-sdk.d.ts` before using an SDK call.
+- Use the root `Makefile` (`make setup`, `make check`, `make update`, `make help`). CI runs the npm scripts with `working-directory: ui`. Commit `ui/dist/index.mjs` whenever `ui/src` changes.
+- Keep Magic Shield, portions and budget deterministic and covered by fast-check properties. An AI review can only raise a status. Never call a dish safe, allergen-free or certified.
+- Use synthetic test data. Never commit secrets, tokens, the dashboard token from `kirocrew token`, or the gateway's `.app_secret`.
+- Update [project progress](docs/progress.md) with verification results. Record actual Kiro contributions with the surface, task, outcome, and commit or pull request when available.
+- Follow git flow ([RELEASING.md](RELEASING.md)): create `feature/`, `fix/`, `docs/` or `chore/` branches from `dev`, then promote `dev` → `main` through pull requests with green CI. There is no `preprod`: nothing is deployed. Never commit directly on `main` or `dev` (the `guard-shell` hook blocks it), and delete feature branches after merging. Write Conventional Commits (`type(scope): description`); the `guard-shell` hook enforces the format. Releases follow [RELEASING.md](RELEASING.md): `VERSION`, `make release`, then push `main` and the `vX.Y.Z` tag, and GitHub Actions regenerate `CHANGELOG.md` and publish the Release. Never edit `CHANGELOG.md` by hand.
+- Cut a release as soon as a user-visible change reaches `main`: `make bump PART=minor` for features, `PART=patch` for fixes, docs and media.
+- Keep public documentation bilingual. English `*.md` is canonical. Update the Spanish `*.es.md` sibling in the same change. Specs, steering, this file and code stay in English.

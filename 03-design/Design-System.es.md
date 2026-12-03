@@ -67,10 +67,10 @@ La página usa el tema del dashboard. Las imágenes de marketing, la presentaci�
 
 | Pantalla | Archivo |
 | --- | --- |
-| Formulario | [01-form.png](../assets/screenshots/01-form.png) |
-| Crew trabajando | [02-running.png](../assets/screenshots/02-running.png) |
-| Crew terminada | [03-crew-done.png](../assets/screenshots/03-crew-done.png) |
-| Tabla de Magic Shield | [04-magic-shield.png](../assets/screenshots/04-magic-shield.png) |
-| Plan y exportación | [05-plan-export.png](../assets/screenshots/05-plan-export.png) |
+| Formulario | [UI-Mockups/01-form.png](UI-Mockups/01-form.png) |
+| Crew trabajando | [UI-Mockups/02-running.png](UI-Mockups/02-running.png) |
+| Crew terminada | [UI-Mockups/03-crew-done.png](UI-Mockups/03-crew-done.png) |
+| Tabla de Magic Shield | [UI-Mockups/04-magic-shield.png](UI-Mockups/04-magic-shield.png) |
+| Plan y exportación | [UI-Mockups/05-plan-export.png](UI-Mockups/05-plan-export.png) |
 
-El logo es [assets/icon/logo.png](../assets/icon/logo.png).
+`UI-Mockups/` guarda capturas reales del dashboard, los mismos archivos que `assets/screenshots/` (que es lo que lista el manifiesto). El logo está en [logo/](logo/BooHood-Event-Crew.png), con una versión de 1024 px, copiado de `assets/icon/logo.png`.

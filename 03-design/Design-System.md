@@ -67,10 +67,10 @@ The page uses the dashboard theme. Marketing images, the deck and the video use 
 
 | Screen | File |
 | --- | --- |
-| Form | [01-form.png](../assets/screenshots/01-form.png) |
-| Crew running | [02-running.png](../assets/screenshots/02-running.png) |
-| Crew done | [03-crew-done.png](../assets/screenshots/03-crew-done.png) |
-| Magic Shield table | [04-magic-shield.png](../assets/screenshots/04-magic-shield.png) |
-| Plan and export | [05-plan-export.png](../assets/screenshots/05-plan-export.png) |
+| Form | [UI-Mockups/01-form.png](UI-Mockups/01-form.png) |
+| Crew running | [UI-Mockups/02-running.png](UI-Mockups/02-running.png) |
+| Crew done | [UI-Mockups/03-crew-done.png](UI-Mockups/03-crew-done.png) |
+| Magic Shield table | [UI-Mockups/04-magic-shield.png](UI-Mockups/04-magic-shield.png) |
+| Plan and export | [UI-Mockups/05-plan-export.png](UI-Mockups/05-plan-export.png) |
 
-The logo is [assets/icon/logo.png](../assets/icon/logo.png).
+`UI-Mockups/` holds real captures from the dashboard, the same files as `assets/screenshots/` (which the manifest lists). The logo is in [logo/](logo/BooHood-Event-Crew.png), with a 1024 px version, copied from `assets/icon/logo.png`.

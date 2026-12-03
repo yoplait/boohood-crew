@@ -20,7 +20,7 @@ Dar a conocer BooHood Event Crew entre los usuarios de Kiro Crew y el jurado de 
 | Cuándo | Canal | Recurso |
 | --- | --- | --- |
 | Día 0 | GitHub Release `v0.1.1` | Notas de la release, comando de instalación |
-| Día 0 | Devpost | [Devpost-Submission.md](../05-hackathon/Devpost-Submission.md), vídeo de demo, presentación |
+| Día 0 | Devpost | [Devpost-Submission.es.md](../05-hackathon/Devpost-Submission.es.md), vídeo de demo, presentación |
 | Día 0 | X y LinkedIn | Posts de lanzamiento ([Social-Posts.es.md](Social-Posts.es.md)), `images/social-card.png` |
 | Día 1 | Artículo en dev.to | "Rules decide, AI can only raise: building a Kiro Crew app" |
 | Día 2 | Comunidad BooHood | Post corto más `images/square-post.png` |

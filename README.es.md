@@ -112,7 +112,7 @@ Tests: 39 tests de Vitest, con propiedades de fast-check para determinismo, seve
 - [Progreso](docs/progress.es.md)
 - [Releases](RELEASING.es.md) y [changelog](CHANGELOG.md) (en inglés, se genera de los commits)
 - [Procedencia](PROVENANCE.es.md)
-- [Envío a Devpost](05-hackathon/Devpost-Submission.md) (en inglés, como pide el hackathon)
+- [Envío a Devpost](05-hackathon/Devpost-Submission.es.md) (en Devpost se pega la versión en inglés)
 - Spec de Kiro: [requirements](.kiro/specs/event-crew/requirements.md), [design](.kiro/specs/event-crew/design.md), [tasks](.kiro/specs/event-crew/tasks.md)
 
 ## Relacionado

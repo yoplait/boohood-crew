@@ -1,0 +1,74 @@
+{
+  "name": "boohood-event-crew",
+  "version": "0.1.0",
+  "displayName": "BooHood Event Crew",
+  "description": "AI-powered community celebrations. One crew. Endless possibilities. A crew of Kiro Crew agents plans a neighbourhood celebration for any season: a menu, deterministic allergen warnings, a timeline, volunteer roles and a shopping list that fits the budget.",
+  "author": "Juan Carlos Perez (perezpardojc)",
+  "license": "MIT",
+  "repo": "https://github.com/yoplait/boohood-crew",
+  "minKiroCrewVersion": "0.14.0",
+  "tags": [
+    "events",
+    "community",
+    "recipes",
+    "allergens",
+    "halloween",
+    "kiroween"
+  ],
+  "highlights": [
+    "Assemble my Crew: six agents plan a celebration from one form",
+    "Magic Shield checks every dish against declared allergens with deterministic rules; AI can only raise a warning, never clear one",
+    "Eight seasonal themes, from BooHood to HollyHood and PartyHood",
+    "Portions, shopping list and budget computed locally, never invented by a model",
+    "Export the plan to Markdown or JSON",
+    "Synthetic data only: no names, addresses or health records"
+  ],
+  "iconPath": "assets/icon/logo.png",
+  "screenshots": [
+    "assets/screenshots/01-form.png",
+    "assets/screenshots/02-running.png",
+    "assets/screenshots/03-crew-done.png",
+    "assets/screenshots/04-magic-shield.png",
+    "assets/screenshots/05-plan-export.png"
+  ],
+  "agents": [
+    "agents/event-coordinator.json",
+    "agents/recipe-witch.json",
+    "agents/magic-shield.json",
+    "agents/event-ghost.json",
+    "agents/shopping-goblin.json",
+    "agents/seasonal-designer.json"
+  ],
+  "skills": [
+    "skills/magic-shield-rules",
+    "skills/seasonal-themes",
+    "skills/event-planning"
+  ],
+  "ui": {
+    "entry": "dist/index.mjs",
+    "pages": [
+      {
+        "route": "/apps/boohood-event-crew",
+        "label": "BooHood Event Crew",
+        "icon": "Ghost"
+      }
+    ]
+  },
+  "permissions": {
+    "api": [
+      "/api/chat",
+      "/api/chat/slots"
+    ],
+    "events": [],
+    "storage": false,
+    "cron": false,
+    "network": false
+  },
+  "platform": {
+    "os": [
+      "macos",
+      "linux",
+      "windows"
+    ]
+  }
+}

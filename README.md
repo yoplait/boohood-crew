@@ -1,2 +1,111 @@
-# boohood-crew
-boohood-crew
+# 👻 BooHood Event Crew
+
+[Español](README.es.md)
+
+**AI-powered community celebrations. One crew. Endless possibilities.**
+
+BooHood Event Crew is a native [Kiro Crew](https://kiro.dev/docs/crew/) app. You describe a neighbourhood celebration, press **Assemble my Crew**, and six Crew agents plan it: the menu, allergen warnings, a timeline, volunteer roles, a shopping list that fits the budget and an invitation. It extends [BooHood](https://boohood.app), our Kiroween 2026 Costume Contest entry, to every season.
+
+> BooHood Event Crew provides dietary awareness based on declared ingredients and AI-assisted suggestions. It does not certify food safety. Ingredients, product labels and possible cross-contamination must be independently verified.
+
+![The app inside the Kiro Crew dashboard](assets/screenshots/01-form.png)
+
+![Magic Shield results from a real run](assets/screenshots/04-magic-shield.png)
+
+## The crew
+
+| Agent | Crew agent name | Job |
+|---|---|---|
+| 🧭 Event Coordinator | `boohood-event-coordinator` | Runs the crew from a normal Crew chat and assembles the plan (delegates with `@kirocrew-core`) |
+| 🧙 Recipe Witch | `boohood-recipe-witch` | Proposes a seasonal menu as structured JSON |
+| 🛡️ Magic Shield | `boohood-magic-shield` | Reviews each dish against the declared allergens |
+| 👻 Event Ghost | `boohood-event-ghost` | Timeline, volunteer roles, decorations |
+| 🛒 Shopping Goblin | `boohood-shopping-goblin` | Groups the shopping list and checks the budget |
+| 🎨 Seasonal Designer | `boohood-seasonal-designer` | Invitation and visual direction |
+
+Each agent card shows Ready, Waiting, Running, Completed, Failed, Cancelled or Requires review, always as text plus an icon.
+
+## How it works
+
+```mermaid
+flowchart LR
+  U[Organiser] -->|Assemble my Crew| P[App page]
+  P -->|Zod-validated request| W[Recipe Witch]
+  W -->|menu JSON| S[Deterministic Magic Shield]
+  S --> M[Magic Shield agent<br/>can only raise a warning]
+  M --> G[Event Ghost]
+  M --> SG[Shopping Goblin]
+  M --> D[Seasonal Designer]
+  S --> L[Local portions, shopping list, budget]
+  G & SG & D & L --> PLAN[Plan]
+  PLAN --> X[Export Markdown / JSON]
+```
+
+The page runs each agent in its own Crew chat session (`POST /api/chat/slots` with the agent, then `POST /api/chat`), the same public surface the built-in Design Critique app uses. The app asks only for the `/api/chat` and `/api/chat/slots` permissions.
+
+Anything that affects safety or money is plain TypeScript, not model output:
+
+- **Magic Shield** matches the 14 EU allergens with whole-word rules: DECLARED_CONFLICT > POSSIBLE_CONFLICT > INFORMATION_MISSING > NO_DECLARED_CONFLICT. The AI review can keep or raise a status, never lower it, so a declared conflict always survives.
+- **Portions** split the guests across dishes of the same course, plus 10%.
+- **Shopping list** merges ingredients and converts g/kg and ml/l. The budget uses synthetic reference prices, labelled as estimates.
+
+If an agent fails or returns invalid JSON, its card says so and the plan continues: the menu falls back to a synthetic catalog and the allergen verdicts come from the local rules.
+
+## Seasonal themes
+
+| Theme | Brand |
+|---|---|
+| halloween | 🎃 BooHood |
+| christmas | 🎄 HollyHood |
+| easter | 🐰 BunnyHood |
+| summer | ☀️ FiestaHood |
+| valentines | 💌 LoveHood |
+| carnival | 🎭 CarnivalHood |
+| harvest | 🌾 HarvestHood |
+| birthday | 🎂 PartyHood |
+
+## Install
+
+You need Kiro Crew 0.14 or later ([installation](https://kiro.dev/docs/crew/installation/)) with a running gateway and a signed-in Kiro account.
+
+```bash
+git clone https://github.com/yoplait/boohood-crew
+kirocrew app install ./boohood-crew        # or: kirocrew app install https://github.com/yoplait/boohood-crew.git
+kirocrew app enable boohood-event-crew
+```
+
+Crew asks you to trust third-party apps before enabling them. Approve **BooHood Event Crew** in the App Store prompt. Then open **BooHood Event Crew** in the sidebar, choose **Christmas demo** and press **Assemble my Crew**.
+
+More detail: [docs/installation.md](docs/installation.md).
+
+## Develop
+
+```bash
+make setup      # npm ci in ui/
+make check      # typecheck, build ui/dist/index.mjs, tests, manifest validation
+make update     # push local changes into the installed app
+```
+
+`ui/dist/index.mjs` is committed because Crew serves it as is. CI rebuilds it and fails if it differs.
+
+Tests: 39 Vitest tests, including fast-check properties for determinism, monotonic severity, raise-only AI merge and quantity-preserving consolidation. See [docs/validation.md](docs/validation.md).
+
+## Docs
+
+- [Architecture](docs/architecture.md)
+- [Agent workflow](docs/agent-workflow.md)
+- [Installation](docs/installation.md)
+- [Validation](docs/validation.md)
+- [Progress](docs/progress.md)
+- [Provenance](PROVENANCE.md)
+- [Devpost submission](DEVPOST-SUBMISSION.md)
+- Kiro spec: [requirements](.kiro/specs/event-crew/requirements.md), [design](.kiro/specs/event-crew/design.md), [tasks](.kiro/specs/event-crew/tasks.md)
+
+## Related
+
+- BooHood app: https://boohood.app · repo https://github.com/yoplait/boohood
+- Demo video: https://youtu.be/dyiEdwDXEoA
+
+## License
+
+[MIT](LICENSE). Demo data is synthetic.

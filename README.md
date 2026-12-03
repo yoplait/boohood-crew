@@ -90,6 +90,17 @@ make update     # push local changes into the installed app
 
 Tests: 39 Vitest tests, including fast-check properties for determinism, monotonic severity, raise-only AI merge and quantity-preserving consolidation. See [docs/validation.md](docs/validation.md).
 
+## Project folders
+
+| Folder | Content |
+|---|---|
+| [01-product](01-product/MVP-Scope.md) | Vision, personas, MVP scope |
+| [02-architecture](02-architecture/README.md) | Architecture, diagram, run sequence, decisions |
+| [03-design](03-design/Design-System.md) | Design system, statuses, themes, palette |
+| [04-development](04-development/Kiro-Workflow.md) | How it was built with Kiro: specs, steering, hooks, tests |
+| [05-hackathon](05-hackathon/Requirements.md) | Kiroween requirements, Devpost text, demo script, video, slide deck |
+| [06-marketing](06-marketing/README.md) | Positioning, launch plan, social posts, press kit, images |
+
 ## Docs
 
 - [Architecture](docs/architecture.md)
@@ -97,8 +108,9 @@ Tests: 39 Vitest tests, including fast-check properties for determinism, monoton
 - [Installation](docs/installation.md)
 - [Validation](docs/validation.md)
 - [Progress](docs/progress.md)
+- [Releases](RELEASING.md) and [changelog](CHANGELOG.md)
 - [Provenance](PROVENANCE.md)
-- [Devpost submission](DEVPOST-SUBMISSION.md)
+- [Devpost submission](05-hackathon/Devpost-Submission.md)
 - Kiro spec: [requirements](.kiro/specs/event-crew/requirements.md), [design](.kiro/specs/event-crew/design.md), [tasks](.kiro/specs/event-crew/tasks.md)
 
 ## Related

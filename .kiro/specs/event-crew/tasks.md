@@ -11,4 +11,4 @@
 - [x] 9. Unit and fast-check property tests (P1–P6). _R3, R4_
 - [x] 10. Manifest validator and CI. _R1.2, R1.3_
 - [x] 11. Install in the local gateway, enable, run the Christmas demo with real agents, capture screenshots. _R1.1, R2.3_
-- [ ] 12. Documentation (README, PROVENANCE, DEVPOST-SUBMISSION, docs/) and release v0.1.0.
+- [x] 12. Documentation (README, PROVENANCE, Devpost submission, docs/) and release v0.1.0. The Devpost text now lives in `05-hackathon/Devpost-Submission.md`.

@@ -1,0 +1,10 @@
+* @yoplait
+
+# Release, CI, Kiro configuration and safety-relevant logic
+/.github/** @yoplait
+/.kiro/** @yoplait
+/VERSION @yoplait
+/app.json @yoplait
+/ui/src/lib/magicShield.ts @yoplait
+/ui/src/lib/allergens.ts @yoplait
+/ui/src/lib/shopping.ts @yoplait

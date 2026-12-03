@@ -1,0 +1,23 @@
+# Dependabot version updates, grouped per ecosystem (one PR instead of one per package),
+# as in yoplait/boohood. Pull requests target dev (git flow, see RELEASING.md).
+version: 2
+updates:
+  - package-ecosystem: npm
+    directory: /ui
+    target-branch: dev
+    schedule:
+      interval: weekly
+    groups:
+      ui:
+        patterns:
+          - "*"
+
+  - package-ecosystem: github-actions
+    directory: /
+    target-branch: dev
+    schedule:
+      interval: weekly
+    groups:
+      actions:
+        patterns:
+          - "*"

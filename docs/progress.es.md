@@ -11,7 +11,7 @@
 | Agente de Kiro IDE | `app.json`, seis agentes, tres skills | Instalada y activada: 6 agentes, 3 skills, sin errores |
 | Agente de Kiro IDE | Esquemas Zod, Magic Shield, compra, temas, orquestación, página | 39/39 tests, bundle generado |
 | Agente de Kiro IDE | Demo de Navidad con agentes reales (ejecución 1) | Plan completo; 6 platos, 2 marcados |
-| Agente de Kiro IDE | Correcciones de la ejecución 2: diseño encogido, precios, bloqueo por aprobación de herramienta | Corregido y probado de nuevo |
+| Agente de Kiro IDE | Correcciones de la ejecución 2: diseño encogido, precios, bloqueo por aprobación de herramienta | Corregido; la ejecución 4 terminó con todos los agentes, 118,55 EUR de 250 |
 | Specs y steering de Kiro | `.kiro/specs/event-crew`, `.kiro/steering` | Requisitos, diseño, tareas |
 
 Pendiente: publicar la release con capturas y abrir un PR al App Registry de Crew.

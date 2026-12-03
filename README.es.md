@@ -12,6 +12,8 @@ BooHood Event Crew es una app nativa de [Kiro Crew](https://kiro.dev/docs/crew/)
 
 ![La app dentro del dashboard de Kiro Crew](assets/screenshots/01-form.png)
 
+![Resultados de Magic Shield de una ejecución real](assets/screenshots/04-magic-shield.png)
+
 ## La crew
 
 | Agente | Nombre del agente en Crew | Tarea |

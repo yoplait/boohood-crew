@@ -7,7 +7,14 @@
   "license": "MIT",
   "repo": "https://github.com/yoplait/boohood-crew",
   "minKiroCrewVersion": "0.14.0",
-  "tags": ["events", "community", "recipes", "allergens", "halloween", "kiroween"],
+  "tags": [
+    "events",
+    "community",
+    "recipes",
+    "allergens",
+    "halloween",
+    "kiroween"
+  ],
   "highlights": [
     "Assemble my Crew: six agents plan a celebration from one form",
     "Magic Shield checks every dish against declared allergens with deterministic rules; AI can only raise a warning, never clear one",
@@ -17,7 +24,13 @@
     "Synthetic data only: no names, addresses or health records"
   ],
   "iconPath": "assets/icon/logo.png",
-  "screenshots": [],
+  "screenshots": [
+    "assets/screenshots/01-form.png",
+    "assets/screenshots/02-running.png",
+    "assets/screenshots/03-crew-done.png",
+    "assets/screenshots/04-magic-shield.png",
+    "assets/screenshots/05-plan-export.png"
+  ],
   "agents": [
     "agents/event-coordinator.json",
     "agents/recipe-witch.json",
@@ -42,13 +55,20 @@
     ]
   },
   "permissions": {
-    "api": ["/api/chat", "/api/chat/slots"],
+    "api": [
+      "/api/chat",
+      "/api/chat/slots"
+    ],
     "events": [],
     "storage": false,
     "cron": false,
     "network": false
   },
   "platform": {
-    "os": ["macos", "linux", "windows"]
+    "os": [
+      "macos",
+      "linux",
+      "windows"
+    ]
   }
 }

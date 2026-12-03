@@ -10,5 +10,5 @@
 - [x] 8. Page with "Assemble my Crew", agent cards, results and export. _R2.1, R2.4, R3.5, R3.7, R4.4, R6.3_
 - [x] 9. Unit and fast-check property tests (P1–P6). _R3, R4_
 - [x] 10. Manifest validator and CI. _R1.2, R1.3_
-- [ ] 11. Install in the local gateway, enable, run the Christmas demo with real agents, capture screenshots. _R1.1, R2.3_
+- [x] 11. Install in the local gateway, enable, run the Christmas demo with real agents, capture screenshots. _R1.1, R2.3_
 - [ ] 12. Documentation (README, PROVENANCE, DEVPOST-SUBMISSION, docs/) and release v0.1.0.

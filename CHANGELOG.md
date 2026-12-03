@@ -6,17 +6,41 @@ _Conventional Commits, newest day first; within each day: Features, Fixes, Docum
 
 Each **`v*`** tag is a semver release; the date is the tagged commit's date.
 
+- **`v0.1.1`** — 2026-12-03
 - **`v0.1.0`** — 2026-12-03
 
 ## 2026-12-03
 
-_Release(s) tagged on this date: `v0.1.0`_
+_Release(s) tagged on this date: `v0.1.1`, `v0.1.0`_
 
 ### Features
 - BooHood Event Crew native Kiro Crew app MVP (`ec28535`)
+- media: record a real dashboard run and build the video, decks and marketing images (`68bd17d`)
+
+### Fixes
+- deps: upgrade zod to 4.6.7 (GHSA-mrhx-c7xc-m3w5) and rebuild the bundle (`c9853a4`)
 
 ### Documentation
 - gateway demo screenshots, validation and progress notes (`fb8cb9d`)
+- spec: add release-and-marketing spec (`667ca7d`)
+- release: document the release flow and check public copy for safety claims (`58dcf6b`)
+- add product, architecture, design and development folders (EN/ES) (`d5255ae`)
+- hackathon: requirements mapping, demo script and Devpost text in 05-hackathon (`4dc3fcd`)
+- marketing: positioning, launch plan, social posts and press kit (EN/ES) (`aa0cbe3`)
+- structure: mirror BooHood folders file by file, add AGENTS.md and structure steering (`51de0c6`)
+- hackathon: demo video of a real run and EN/ES slide decks with PDFs (`9375382`)
+- marketing: social card, square post and story from real captures (`788f5b6`)
+- record the real run, align design labels with the UI, close spec tasks (`429eb8d`)
+- link this app's demo video and keep the BooHood video as related (`7e81c48`)
+
+### Chores
+- release: add VERSION, version sync, changelog generator and release make targets (`0c20355`)
+- kiro: guard-shell, bilingual docs and safety-critical hooks (`92c7790`)
+- flow: release flow, project folders and real-use media (#2) (`df05c8d`)
+- flow: promote dev to main (#3) (`8304bbd`)
+
+### CI
+- git flow CI, changelog and GitHub Release workflows, PR template, CODEOWNERS and Dependabot (`cdca3b9`)
 
 ### Other
 - Initial commit (`ae4fba3`)

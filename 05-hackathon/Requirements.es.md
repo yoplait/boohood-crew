@@ -22,6 +22,6 @@ BooHood Event Crew es la candidatura de Kiroween 2026 al premio extra **Best Kir
 | --- | --- |
 | Texto de Devpost (EN/ES; en Devpost se pega el inglés) | [Devpost-Submission.es.md](Devpost-Submission.es.md) |
 | Guion de la demo | [Demo-Script.es.md](Demo-Script.es.md) |
-| Vídeo de demo | `05-hackathon/video/BooHood-Event-Crew-demo.mp4` |
+| Vídeo de demo | https://youtu.be/snnYt58QiwQ (archivo: `05-hackathon/video/BooHood-Event-Crew-demo.mp4`) |
 | Presentación (EN/ES, PPTX y PDF) | `05-hackathon/presentation/` |
 | Kit de marketing | [06-marketing](../06-marketing/README.es.md) |

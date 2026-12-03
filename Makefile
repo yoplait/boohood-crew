@@ -5,7 +5,7 @@ PY ?= $(HOME)/.boohood-tmp/venv/bin/python
 VERSION := $(shell tr -d '[:space:]' < VERSION)
 
 .PHONY: help setup build test validate version test-docs test-copy check install enable update dev \
-        changelog bump release record video deck images media
+        changelog bump release smoke record video deck images media
 
 help:             ## Show this help
 	@grep -E '^[a-z-]+:.*## ' $(MAKEFILE_LIST) | sed -E 's/:.*## /\t/' | expand -t 18
@@ -75,6 +75,9 @@ release:          ## Tag v$(VERSION) on a clean, up-to-date main (local only; pr
 	@echo "Then prepare the next version: make bump PART=patch|minor|major"
 
 # ---------------------------------------------------------------- media (see 05-hackathon/Demo-Script.md)
+
+smoke:            ## Load the installed app in the local dashboard without running agents (no credits)
+	cd scripts/media && npm ci --no-audit --no-fund --silent && node smoke.mjs
 
 record:           ## Record a real Christmas run in the local dashboard (needs the gateway and the app enabled)
 	cd scripts/media && npm ci --no-audit --no-fund --silent && node record.mjs

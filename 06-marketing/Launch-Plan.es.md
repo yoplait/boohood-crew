@@ -31,7 +31,7 @@ Dar a conocer BooHood Event Crew entre los usuarios de Kiro Crew y el jurado de 
 
 | Recurso | Archivo |
 | --- | --- |
-| Vídeo de demo | `05-hackathon/video/BooHood-Event-Crew-demo.mp4` |
+| Vídeo de demo | https://youtu.be/snnYt58QiwQ (archivo: `05-hackathon/video/BooHood-Event-Crew-demo.mp4`) |
 | Presentación | `05-hackathon/presentation/BooHood-Event-Crew-deck.es.pptx` (con su PDF) |
 | Tarjeta social 1200×630 | `06-marketing/images/social-card.png` |
 | Post cuadrado 1080×1080 | `06-marketing/images/square-post.png` |

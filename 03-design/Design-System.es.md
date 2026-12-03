@@ -17,7 +17,7 @@ La página vive dentro del dashboard de Kiro Crew, así que usa los componentes 
 | --- | --- | --- |
 | Ready | ○ | Sin empezar |
 | Waiting | ⏳ | Esperando a un agente anterior |
-| Running | ◐ | Trabajando |
+| Running | ▶ | Trabajando |
 | Completed | ✓ | Terminado con una respuesta válida |
 | Failed | ✕ | Error; el plan sigue |
 | Cancelled | ⊘ | Parado por el organizador |
@@ -27,10 +27,10 @@ La página vive dentro del dashboard de Kiro Crew, así que usa los componentes 
 
 | Estado | Se muestra como | Badge |
 | --- | --- | --- |
-| DECLARED_CONFLICT | ⛔ Declared conflict | danger |
-| POSSIBLE_CONFLICT | ⚠️ Possible conflict | warning |
-| INFORMATION_MISSING | ❓ Information missing | warning |
-| NO_DECLARED_CONFLICT | ○ No declared conflict | neutral |
+| DECLARED_CONFLICT | ⛔ Declared conflict | err |
+| POSSIBLE_CONFLICT | ⚠ Possible conflict | warn |
+| INFORMATION_MISSING | ❓ Information missing | warn |
+| NO_DECLARED_CONFLICT | ✅ No declared conflict | ok |
 
 "No declared conflict" es lo máximo que llega a decir la app. Nunca dice que algo sea seguro, sin alérgenos o certificado.
 

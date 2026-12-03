@@ -26,7 +26,7 @@ Requisitos: gateway de Kiro Crew en `localhost:5476`, la app instalada y activad
 
 ```bash
 make record   # ejecución real en el dashboard: vídeo en bruto, marcas de tiempo y capturas
-make deck     # presentaciones (el vídeo reutiliza la portada y la diapositiva final)
+make deck     # presentaciones EN/ES (.pptx) y sus PDF
 make images   # imágenes de marketing a partir de las capturas
 make video    # narración, rótulos, aceleración y el MP4 final
 ```

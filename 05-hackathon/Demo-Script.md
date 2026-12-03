@@ -26,7 +26,7 @@ Requirements: Kiro Crew gateway running on `localhost:5476`, the app installed a
 
 ```bash
 make record   # real run in the dashboard: raw video, timestamps and stills
-make deck     # slide decks (the video reuses the cover and end slides)
+make deck     # slide decks EN/ES (.pptx) and their PDFs
 make images   # marketing images from the stills
 make video    # narration, captions, speed-up and the final MP4
 ```

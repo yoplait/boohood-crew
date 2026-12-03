@@ -6,13 +6,14 @@ _Conventional Commits, newest day first; within each day: Features, Fixes, Docum
 
 Each **`v*`** tag is a semver release; the date is the tagged commit's date.
 
+- **`v0.1.3`** — 2026-12-03
 - **`v0.1.2`** — 2026-12-03
 - **`v0.1.1`** — 2026-12-03
 - **`v0.1.0`** — 2026-12-03
 
 ## 2026-12-03
 
-_Release(s) tagged on this date: `v0.1.2`, `v0.1.1`, `v0.1.0`_
+_Release(s) tagged on this date: `v0.1.3`, `v0.1.2`, `v0.1.1`, `v0.1.0`_
 
 ### Features
 - BooHood Event Crew native Kiro Crew app MVP (`ec28535`)
@@ -35,6 +36,9 @@ _Release(s) tagged on this date: `v0.1.2`, `v0.1.1`, `v0.1.0`_
 - link this app's demo video and keep the BooHood video as related (`7e81c48`)
 - video: link the published YouTube demo and align social posts with the recorded run (`b929c73`)
 - video: link the published YouTube demo (#7) (`66ab051`)
+- hackathon: the Crew app is part of the BooHood submission, not a separate entry (`be6c203`)
+- readme: CI, release, license and project badges (`7d9ef50`)
+- hackathon: the Crew app is part of the BooHood submission (#11) (`6bbe948`)
 
 ### Tests
 - smoke: load the installed app in the real dashboard without running agents (`3180217`)
@@ -49,6 +53,9 @@ _Release(s) tagged on this date: `v0.1.2`, `v0.1.1`, `v0.1.0`_
 - flow: sync main into dev (#6) (`20db670`)
 - deps: bump the actions group with 4 updates (#4) (`ed1103f`)
 - flow: promote dev to main (#9) (`4e41705`)
+- release: bump version to 0.1.3 (`567795a`)
+- flow: sync main into dev (#10) (`d417d29`)
+- flow: promote dev to main (#12) (`8afa8ec`)
 
 ### CI
 - git flow CI, changelog and GitHub Release workflows, PR template, CODEOWNERS and Dependabot (`cdca3b9`)

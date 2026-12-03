@@ -1,0 +1,16 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "Guard shell commands",
+      "trigger": "PreToolUse",
+      "description": "Blocks shell commands that would stage .env files or .app_secret, stage everything at once, commit directly on dev or main, use a non-Conventional commit subject, rewrite history, change commit dates or save the dashboard token. Asks before a force push.",
+      "matcher": "execute_bash",
+      "action": {
+        "type": "command",
+        "command": "node scripts/hooks/guard-shell.mjs",
+        "timeout": 10
+      }
+    }
+  ]
+}

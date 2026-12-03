@@ -1,0 +1,112 @@
+[
+ {
+  "id": "01-intro",
+  "kind": "card",
+  "title": "BooHood Event Crew",
+  "line": "One crew of AI agents plans your neighbourhood celebration.",
+  "say": "This is BooHood Event Crew. One crew of A I agents plans your neighbourhood celebration. First, let's see what Kiro Crew is."
+ },
+ {
+  "id": "02-crew",
+  "kind": "still",
+  "image": "crew-agents.png",
+  "title": "What is Kiro Crew?",
+  "line": "A personal AI agent that runs on your own machine, with a web dashboard.",
+  "say": "Kiro Crew is an open source personal A I agent that runs on your own computer. A program called the gateway keeps your chats, memory and schedules, and you work with it from this dashboard. Here you define agents, with their own instructions, and skills, which are know-how an agent loads when it needs it."
+ },
+ {
+  "id": "03-apps",
+  "kind": "still",
+  "image": "crew-apps.png",
+  "title": "Apps extend Crew",
+  "line": "An app is a folder with app.json: agents, skills and dashboard pages.",
+  "say": "Crew can be extended with apps. An app is a folder with an app dot json file. It can add agents, skills, tools, schedules and pages to the dashboard. You find apps in Discover, press install, then enable."
+ },
+ {
+  "id": "04-ours",
+  "kind": "image",
+  "image": "architecture",
+  "title": "Our app",
+  "line": "6 agents · 3 skills · 1 page · only 2 permissions",
+  "say": "Our app adds six agents, three skills and one dashboard page. It asks for only two permissions: to open chat sessions with its own agents. Nothing runs on any server of ours."
+ },
+ {
+  "id": "05-page",
+  "kind": "clip",
+  "from": "page",
+  "to": "form",
+  "title": "The app inside Crew",
+  "line": "Open it from the sidebar. The disclaimer comes first.",
+  "say": "Here it is, inside the real dashboard, on a local gateway. The first thing on the page is the disclaimer: this is dietary awareness, never certification."
+ },
+ {
+  "id": "06-form",
+  "kind": "clip",
+  "from": "form",
+  "to": "assemble",
+  "hold": 6,
+  "title": "Describe the celebration",
+  "line": "Christmas demo: 30 guests, 250 EUR, 4 hours, gluten and tree nuts declared.",
+  "say": "We load the Christmas demo. Thirty guests, two hundred and fifty euros, four hours, vegetarian options, and two declared allergens: gluten and tree nuts. It is synthetic data, with no names."
+ },
+ {
+  "id": "07-assemble",
+  "kind": "clip",
+  "from": "assemble",
+  "to": "done",
+  "speed": "fit",
+  "title": "Assemble my Crew",
+  "line": "Each agent runs in its own Crew chat session. Real run, sped up.",
+  "say": "Now, Assemble my Crew. Each agent runs in its own Crew chat session. The Recipe Witch writes the menu. Then Magic Shield checks it. Then three agents work in parallel: the timeline, the shopping list, and the invitation. This is the real run, sped up. It took about a minute and a half."
+ },
+ {
+  "id": "08-done",
+  "kind": "clip",
+  "from": "done",
+  "to": "shield",
+  "hold": 4,
+  "title": "Every card says what happened",
+  "line": "Completed, or Requires review. Words and icons, never colour alone.",
+  "say": "Every card says what happened, in words and icons. In this run, the Magic Shield agent's card says requires review, so the rule verdicts stand. A failed review never removes a warning.",
+  "len": 3.0
+ },
+ {
+  "id": "09-shield",
+  "kind": "screen",
+  "title": "Magic Shield",
+  "line": "Rules decide. The AI can only raise a warning, never lower it.",
+  "say": "This is Magic Shield. Deterministic rules check every dish against the declared allergens. Store bought stock: possible conflict. Store bought cheese: information missing, check the label. The A I can only raise a warning, never lower it.",
+  "image": "magic-shield.png"
+ },
+ {
+  "id": "10-shopping",
+  "kind": "screen",
+  "title": "Shopping list and budget",
+  "line": "Computed locally: 27 items, about 133 EUR of 250.",
+  "say": "The shopping list and the budget are computed locally. Twenty seven items, about one hundred and thirty three euros of two hundred and fifty. The prices are estimates, and the page says so.",
+  "image": "shopping.png"
+ },
+ {
+  "id": "11-plan",
+  "kind": "clip",
+  "from": "plan",
+  "to": "end",
+  "title": "The full plan",
+  "line": "Timeline, volunteers, invitation. Export to Markdown or JSON.",
+  "say": "And the full plan: timeline, volunteer roles and the invitation, ready to export and share with the neighbours."
+ },
+ {
+  "id": "12-kiro",
+  "kind": "card",
+  "title": "Built with Kiro",
+  "line": "Specs · steering · hooks · 39 tests with fast-check properties",
+  "say": "We built it with Kiro, spec first: requirements, design and tasks, steering rules and hooks, and thirty nine tests, including property tests for the safety rules."
+ },
+ {
+  "id": "13-end",
+  "kind": "card",
+  "title": "Install it in your own Crew",
+  "line": "kirocrew app install https://github.com/yoplait/boohood-crew.git",
+  "say": "Install it in your own Crew from GitHub, and assemble your crew. Thanks for watching."
+ }
+]

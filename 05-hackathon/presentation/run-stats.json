@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-03",
+  "gateway": "Kiro Crew 0.14.1, local",
+  "scenario": "Christmas demo (synthetic)",
+  "guests": 30,
+  "dishes": 6,
+  "flagged": 3,
+  "estimate": 133.48,
+  "budget": 250,
+  "shopping_items": 27,
+  "crew_seconds": 97,
+  "agents_completed": ["Recipe Witch", "Event Ghost", "Shopping Goblin", "Seasonal Designer"],
+  "agents_requires_review": ["Magic Shield", "Event Coordinator"],
+  "note": "The Magic Shield agent card showed Requires review, so the deterministic verdicts stood (Local rules)."
+}

@@ -1,0 +1,15 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "Safety-critical file reminder",
+      "trigger": "PostFileSave",
+      "description": "When the allergen dictionary, Magic Shield, shopping or schema code is saved, reminds the agent of the invariants and the tests that must pass.",
+      "matcher": "ui/src/lib/(allergens|magicShield|shopping|schemas)\\.ts$",
+      "action": {
+        "type": "agent",
+        "prompt": "A safety-relevant BooHood Event Crew file was just saved. Before finishing: (1) Magic Shield stays deterministic and an AI review can only keep or raise a status, never lower it; DECLARED_CONFLICT always survives; (2) no status or text may call a dish safe, allergen-free or certified, and the disclaimer stays verbatim; (3) statuses keep words plus an icon; (4) portions and shopping totals stay deterministic and quantity-preserving; (5) run `make check` (property tests P1–P6 included), rebuild and commit ui/dist/index.mjs, and record the real result in docs/progress.md."
+      }
+    }
+  ]
+}

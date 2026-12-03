@@ -1,0 +1,18 @@
+.DS_Store
+node_modules/
+coverage/
+*.log
+
+# Secrets: never commit tokens, env files or the gateway's app secret
+.env
+.env.*
+!.env.example
+.app_secret
+*.pem
+*.key
+
+# Media intermediates (regenerate with make record / make video)
+05-hackathon/video/raw/
+05-hackathon/video/build/
+05-hackathon/video/voice/
+scripts/**/__pycache__/

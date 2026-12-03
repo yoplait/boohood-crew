@@ -77,13 +77,31 @@ If an agent fails or returns invalid JSON, its card says so and the plan continu
 
 You need Kiro Crew 0.14 or later ([installation](https://kiro.dev/docs/crew/installation/)) with a running gateway and a signed-in Kiro account.
 
+Tested on 3 Dec 2026 on Kiro Crew 0.14.1 (macOS), installing from this public URL exactly as below:
+
 ```bash
-git clone https://github.com/yoplait/boohood-crew
-kirocrew app install ./boohood-crew        # or: kirocrew app install https://github.com/yoplait/boohood-crew.git
+# 1. Install from GitHub (no build step: ui/dist/index.mjs is committed)
+kirocrew app install https://github.com/yoplait/boohood-crew.git
+
+# 2. Trust this app only. Crew blocks third-party apps until you do,
+#    and `app enable` fails with "third-party app execution is disabled".
+#    If you already trust other apps, add "boohood-event-crew" to your existing list instead.
+kirocrew config set agent.apps_trusted --value-base64="$(printf '["boohood-event-crew"]' | base64)"
+
+# 3. Enable: registers 6 agents and 3 skills
 kirocrew app enable boohood-event-crew
 ```
 
-Crew asks you to trust third-party apps before enabling them. Approve **BooHood Event Crew** in the App Store prompt. Then open **BooHood Event Crew** in the sidebar, choose **Christmas demo** and press **Assemble my Crew**.
+Instead of steps 2 and 3, you can enable the app from the dashboard (Apps → Library) and approve **BooHood Event Crew** in the trust prompt.
+
+### Try it (about 2 minutes)
+
+1. Open the dashboard: `kirocrew token` prints the link.
+2. Choose **BooHood Event Crew** in the sidebar.
+3. Press **🎄 Christmas demo** (synthetic data: 30 guests, 250 EUR, gluten and tree nuts declared), then **👻 Assemble my Crew**.
+4. Watch the six agent cards change state. In our recorded run the crew finished in 97 seconds. Then scroll to the Magic Shield table, the shopping list and the full plan, and export it to Markdown or JSON.
+
+No login, API key or extra configuration is needed beyond a signed-in Kiro Crew. All data is synthetic.
 
 More detail: [docs/installation.md](docs/installation.md).
 

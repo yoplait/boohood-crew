@@ -79,13 +79,31 @@ Si un agente falla o devuelve JSON no válido, su tarjeta lo indica y el plan co
 
 Necesitas Kiro Crew 0.14 o posterior ([instalación](https://kiro.dev/docs/crew/installation/)) con el gateway en marcha y una cuenta de Kiro iniciada.
 
+Probado el 3 de diciembre de 2026 en Kiro Crew 0.14.1 (macOS), instalando desde esta URL pública exactamente así:
+
 ```bash
-git clone https://github.com/yoplait/boohood-crew
-kirocrew app install ./boohood-crew        # o: kirocrew app install https://github.com/yoplait/boohood-crew.git
+# 1. Instalar desde GitHub (sin compilar: ui/dist/index.mjs está commiteado)
+kirocrew app install https://github.com/yoplait/boohood-crew.git
+
+# 2. Confiar solo en esta app. Crew bloquea las apps de terceros hasta que lo hagas,
+#    y `app enable` falla con "third-party app execution is disabled".
+#    Si ya confías en otras apps, añade "boohood-event-crew" a tu lista en lugar de sustituirla.
+kirocrew config set agent.apps_trusted --value-base64="$(printf '["boohood-event-crew"]' | base64)"
+
+# 3. Activar: registra 6 agentes y 3 skills
 kirocrew app enable boohood-event-crew
 ```
 
-Crew pide confiar en las apps de terceros antes de activarlas. Aprueba **BooHood Event Crew** en el aviso de la App Store. Después abre **BooHood Event Crew** en la barra lateral, elige **Christmas demo** y pulsa **Assemble my Crew**.
+En lugar de los pasos 2 y 3, puedes activar la app desde el panel (Apps → Library) y aprobar **BooHood Event Crew** en el aviso de confianza.
+
+### Pruébala (unos 2 minutos)
+
+1. Abre el panel: `kirocrew token` imprime el enlace.
+2. Elige **BooHood Event Crew** en la barra lateral.
+3. Pulsa **🎄 Christmas demo** (datos sintéticos: 30 invitados, 250 EUR, gluten y frutos de cáscara declarados) y después **👻 Assemble my Crew**.
+4. Mira cómo cambian de estado las seis tarjetas de agente. En nuestra ejecución grabada la crew terminó en 97 segundos. Después baja hasta la tabla de Magic Shield, la lista de la compra y el plan completo, y expórtalo a Markdown o JSON.
+
+No hace falta login, clave de API ni configuración extra, solo Kiro Crew con sesión iniciada. Todos los datos son sintéticos.
 
 Más detalle: [docs/installation.es.md](docs/installation.es.md).
 

@@ -1,0 +1,12 @@
+{
+  "name": "boohood-event-crew-media",
+  "private": true,
+  "type": "module",
+  "description": "Records the real app in the local Kiro Crew dashboard for the demo video, deck and marketing images.",
+  "scripts": {
+    "record": "node record.mjs"
+  },
+  "devDependencies": {
+    "playwright-core": "1.65.1"
+  }
+}

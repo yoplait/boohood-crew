@@ -77,14 +77,14 @@ release:          ## Tag v$(VERSION) on a clean, up-to-date main (local only; pr
 # ---------------------------------------------------------------- media (see 05-hackathon/Demo-Script.md)
 
 record:           ## Record a real Christmas run in the local dashboard (needs the gateway and the app enabled)
-	cd ui && node ../scripts/media/record.mjs
+	cd scripts/media && npm ci --no-audit --no-fund --silent && node record.mjs
 
 video:            ## Narration and final demo video from the last recording
 	$(PY) scripts/media/compose.py
 
-deck:             ## Slide decks EN/ES (.pptx) and their PDF exports
+deck:             ## Slide decks EN/ES (.pptx, editable) and PDF exports (macOS Quick Look, no LibreOffice)
 	$(PY) scripts/media/build-deck.py
-	cd 05-hackathon/presentation && soffice --headless --convert-to pdf BooHood-Event-Crew-deck.en.pptx BooHood-Event-Crew-deck.es.pptx >/dev/null
+	$(PY) scripts/media/deck-pdf.py
 
 images:           ## Marketing images from the real screenshots
 	$(PY) scripts/media/marketing-images.py

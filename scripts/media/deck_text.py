@@ -1,0 +1,141 @@
+"""Slide text for BooHood-Event-Crew-deck.{en,es}.pptx. Facts follow https://kiro.dev/docs/crew/ and
+https://kiro.dev/docs/crew/apps/ and the real run in run-stats.json. Checked by scripts/check-copy.mjs."""
+
+TEXT = {
+    "en": {
+        "cover": ("Kiroween 2026 · Best Kiro Crew App", "BooHood Event Crew",
+                  "AI-powered community celebrations. One crew. Endless possibilities.",
+                  "A native Kiro Crew app: six agents plan a neighbourhood celebration from one form."),
+        "crew": ("First: what is Kiro Crew?", [
+            ("A personal AI agent on your machine", "Open source. A program called the Gateway runs on your computer (or a server you control) and keeps your sessions, memory and schedules."),
+            ("One dashboard, many doors", "Work from the web dashboard at localhost:5476, the desktop app, the CLI, or chat channels like Slack and Telegram."),
+            ("Agents and skills", "Agents are specialised assistants with their own instructions. Skills are on-demand know-how an agent can load."),
+            ("Apps", "Packages that add agents, skills, tools, schedules or dashboard pages. You install them from the built-in App Store."),
+        ], "crew-agents.png", "The real dashboard: bots, custom agents, skills, steering, hooks"),
+        "app": ("What is a Crew app?", [
+            "An app is a folder with an app.json manifest.",
+            "It can contribute agents, skills, MCP tools, cron jobs, dashboard pages and backends.",
+            "Install: Apps → Discover → Install, then Enable. Crew copies the app and registers what it declares.",
+            "Each app asks for permissions up front. You approve them in a trust dialog.",
+        ], "crew-apps.png", "Apps → Discover, inside Kiro Crew"),
+        "ours": ("Our app, in one picture", [
+            ("6 agents", "Recipe Witch, Magic Shield, Event Ghost, Shopping Goblin, Seasonal Designer, Event Coordinator"),
+            ("3 skills", "Magic Shield rules, seasonal themes, event planning"),
+            ("1 page", "A dashboard page with the form, the crew cards and the plan"),
+            ("2 permissions", "/api/chat and /api/chat/slots. No storage, cron or network"),
+        ], "architecture.png"),
+        "problem": ("The problem", [
+            "A shared table for 30 neighbours means a menu, a budget, a timeline and volunteers.",
+            "And the allergies someone mentioned in the group chat.",
+            "It usually lands on one person, in a spreadsheet, the night before.",
+        ], "That is a job for a crew."),
+        "flow": ("How one run works", [
+            ("1", "You fill one form", "Theme, guests, budget, hours, vegetarian, declared allergens. Synthetic data, no names."),
+            ("2", "Recipe Witch", "Proposes the menu as structured JSON."),
+            ("3", "Magic Shield", "Rules check every dish. The agent reviews, and can only raise a warning."),
+            ("4", "Three agents in parallel", "Event Ghost (timeline), Shopping Goblin (budget), Seasonal Designer (invitation)."),
+            ("5", "The plan", "Portions, shopping list and budget computed locally. Export to Markdown or JSON."),
+        ], "crew-working.png"),
+        "run": ("A real run, recorded", "Christmas demo · 30 guests · 250 EUR · 4 hours · gluten and tree nuts declared",
+                ["Guests", "Dishes", "Flagged dishes", "Estimate (EUR)", "Crew time"], "crew-done.png",
+                "In this run the Magic Shield agent's card showed Requires review, so the rule verdicts stood. A failed review never removes a warning."),
+        "shield": ("Magic Shield: rules decide, AI can only raise", [
+            ("⛔ Declared conflict", "A declared allergen is in the dish."),
+            ("⚠ Possible conflict", "May contain, or traces."),
+            ("❓ Information missing", "Unknown, empty or brand-dependent ingredients."),
+            ("✅ No declared conflict", "The strongest thing the app ever says."),
+        ], "magic-shield.png", "Dietary awareness, never certification. Words and icons, never colour alone."),
+        "plan": ("Shopping list and plan", "Portions split guests across dishes plus 10%. Ingredients are merged and converted (g/kg, ml/l). Prices are synthetic estimates and the page says so.",
+                 "shopping.png", "plan-export.png"),
+        "limits": ("What it does, and what it never does", "It does", [
+            "Plan menu, timeline, volunteers, shopping, budget and invitation",
+            "Flag dishes against declared allergens",
+            "Keep going when an agent fails, and say so",
+            "Export the plan",
+        ], "It never does", [
+            "Say a dish is safe or certified",
+            "Let the AI remove a warning",
+            "Ask for names, addresses or health records",
+            "Change the BooHood production app",
+        ]),
+        "kiro": ("Built with Kiro", [
+            ("Specs", "Requirements, design and tasks for the app and for this release"),
+            ("Steering", "Product, tech, structure, testing and security rules"),
+            ("Hooks", "Guard shell commands, keep EN/ES docs in sync, safety reminders"),
+            ("Property tests", "fast-check: determinism, raise-only, quantity-preserving"),
+            ("Git flow", "feature → dev → main, Conventional Commits, automatic releases"),
+        ], [("39", "tests"), ("6", "properties"), ("6", "agents"), ("2", "permissions")]),
+        "end": ("Install it in your own Crew", [
+            "kirocrew app install https://github.com/yoplait/boohood-crew.git",
+            "kirocrew app enable boohood-event-crew",
+        ], "Then open BooHood Event Crew in the sidebar and press Assemble my Crew.", "github.com/yoplait/boohood-crew", "Thank you!"),
+    },
+    "es": {
+        "cover": ("Kiroween 2026 · Best Kiro Crew App", "BooHood Event Crew",
+                  "AI-powered community celebrations. One crew. Endless possibilities.",
+                  "Una app nativa de Kiro Crew: seis agentes planifican una celebración vecinal a partir de un formulario."),
+        "crew": ("Primero: ¿qué es Kiro Crew?", [
+            ("Un agente de IA personal en tu ordenador", "Código abierto. Un programa llamado Gateway se ejecuta en tu ordenador (o en un servidor tuyo) y guarda tus sesiones, memoria y tareas programadas."),
+            ("Un panel, muchas puertas", "Trabajas desde el panel web en localhost:5476, la app de escritorio, la terminal o canales de chat como Slack y Telegram."),
+            ("Agentes y skills", "Los agentes son asistentes especializados con sus propias instrucciones. Las skills son conocimientos que un agente carga cuando los necesita."),
+            ("Apps", "Paquetes que añaden agentes, skills, herramientas, tareas programadas o páginas al panel. Se instalan desde la tienda de apps integrada."),
+        ], "crew-agents.png", "El panel real: bots, agentes propios, skills, steering, hooks"),
+        "app": ("¿Qué es una app de Crew?", [
+            "Una app es una carpeta con un manifiesto app.json.",
+            "Puede aportar agentes, skills, herramientas MCP, tareas programadas, páginas del panel y backends.",
+            "Instalar: Apps → Discover → Install y después Enable. Crew copia la app y registra lo que declara.",
+            "Cada app pide sus permisos por adelantado. Tú los apruebas en un diálogo de confianza.",
+        ], "crew-apps.png", "Apps → Discover, dentro de Kiro Crew"),
+        "ours": ("Nuestra app, en una imagen", [
+            ("6 agentes", "Recipe Witch, Magic Shield, Event Ghost, Shopping Goblin, Seasonal Designer, Event Coordinator"),
+            ("3 skills", "Reglas de Magic Shield, temas de temporada, planificación de eventos"),
+            ("1 página", "Una página del panel con el formulario, las tarjetas de la crew y el plan"),
+            ("2 permisos", "/api/chat y /api/chat/slots. Sin almacenamiento, tareas programadas ni red"),
+        ], "architecture.png"),
+        "problem": ("El problema", [
+            "Una mesa compartida para 30 vecinos supone un menú, un presupuesto, un horario y voluntarios.",
+            "Y las alergias que alguien mencionó en el grupo de chat.",
+            "Normalmente le toca a una sola persona, en una hoja de cálculo, la noche anterior.",
+        ], "Es un trabajo para una crew."),
+        "flow": ("Cómo funciona una ejecución", [
+            ("1", "Rellenas un formulario", "Tema, invitados, presupuesto, horas, vegetariano, alérgenos declarados. Datos sintéticos, sin nombres."),
+            ("2", "Recipe Witch", "Propone el menú como JSON estructurado."),
+            ("3", "Magic Shield", "Las reglas revisan cada plato. El agente revisa, y solo puede subir un aviso."),
+            ("4", "Tres agentes en paralelo", "Event Ghost (horario), Shopping Goblin (presupuesto), Seasonal Designer (invitación)."),
+            ("5", "El plan", "Raciones, lista de la compra y presupuesto calculados en local. Exportación a Markdown o JSON."),
+        ], "crew-working.png"),
+        "run": ("Una ejecución real, grabada", "Demo de Navidad · 30 invitados · 250 EUR · 4 horas · gluten y frutos de cáscara declarados",
+                ["Invitados", "Platos", "Platos con aviso", "Estimación (EUR)", "Tiempo de la crew"], "crew-done.png",
+                "En esta ejecución la tarjeta del agente Magic Shield mostró Requires review, así que se mantuvieron los veredictos de las reglas. Una revisión fallida nunca quita un aviso."),
+        "shield": ("Magic Shield: deciden las reglas, no la IA", [
+            ("⛔ Declared conflict", "El plato lleva un alérgeno declarado."),
+            ("⚠ Possible conflict", "Puede contener, o trazas."),
+            ("❓ Information missing", "Ingredientes desconocidos, vacíos o que dependen de la marca."),
+            ("✅ No declared conflict", "Lo máximo que llega a decir la app."),
+        ], "magic-shield.png", "Información dietética, nunca certificación. Palabras e iconos, nunca solo color."),
+        "plan": ("Lista de la compra y plan", "Las raciones reparten a los invitados entre los platos y suman un 10%. Los ingredientes se agrupan y se convierten (g/kg, ml/l). Los precios son estimaciones sintéticas y la página lo dice.",
+                 "shopping.png", "plan-export.png"),
+        "limits": ("Lo que hace, y lo que nunca hace", "Hace", [
+            "Planificar menú, horario, voluntarios, compra, presupuesto e invitación",
+            "Marcar platos según los alérgenos declarados",
+            "Seguir adelante si falla un agente, y decirlo",
+            "Exportar el plan",
+        ], "Nunca", [
+            "Decir que un plato es seguro o está certificado",
+            "Dejar que la IA quite un aviso",
+            "Pedir nombres, direcciones o datos de salud",
+            "Cambiar la app de producción de BooHood",
+        ]),
+        "kiro": ("Construida con Kiro", [
+            ("Specs", "Requisitos, diseño y tareas para la app y para esta release"),
+            ("Steering", "Reglas de producto, tecnología, estructura, tests y seguridad"),
+            ("Hooks", "Vigilan los comandos, sincronizan docs EN/ES, recuerdan la seguridad"),
+            ("Tests de propiedades", "fast-check: determinismo, solo sube, conserva cantidades"),
+            ("Git flow", "feature → dev → main, Conventional Commits, releases automáticas"),
+        ], [("39", "tests"), ("6", "propiedades"), ("6", "agentes"), ("2", "permisos")]),
+        "end": ("Instálala en tu propio Crew", [
+            "kirocrew app install https://github.com/yoplait/boohood-crew.git",
+            "kirocrew app enable boohood-event-crew",
+        ], "Después abre BooHood Event Crew en la barra lateral y pulsa Assemble my Crew.", "github.com/yoplait/boohood-crew", "¡Gracias!"),
+    },
+}

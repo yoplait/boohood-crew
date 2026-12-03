@@ -1,0 +1,15 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "Keep English and Spanish docs in sync",
+      "trigger": "PostFileSave",
+      "description": "When a bilingual public document is saved, reminds the agent to update its English or Spanish counterpart with the same content.",
+      "matcher": "(README|RELEASING|PROVENANCE|0[1-6]-[\\w-]+/[\\w-]+|docs/[\\w-]+)(\\.es)?\\.md$",
+      "action": {
+        "type": "agent",
+        "prompt": "A BooHood Event Crew document was saved. If it is a public bilingual document (not under .kiro/, skills/ or .github/, and not 05-hackathon/Devpost-Submission.md), English (*.md) and Spanish (*.es.md) must say the same thing: same sections, facts, numbers, commit ids and links (Spanish links point to *.es.md where one exists). Update the counterpart, then run `make test-docs` and `make test-copy`."
+      }
+    }
+  ]
+}

@@ -92,6 +92,17 @@ make update     # lleva los cambios locales a la app instalada
 
 Tests: 39 tests de Vitest, con propiedades de fast-check para determinismo, severidad monótona, combinación con la IA que solo sube y consolidación que conserva las cantidades. Ver [docs/validation.es.md](docs/validation.es.md).
 
+## Carpetas del proyecto
+
+| Carpeta | Contenido |
+|---|---|
+| [01-product](01-product/MVP-Scope.es.md) | Visión, personas, alcance del MVP |
+| [02-architecture](02-architecture/README.es.md) | Arquitectura, diagrama, secuencia de ejecución, decisiones |
+| [03-design](03-design/Design-System.es.md) | Sistema de diseño, estados, temas, paleta |
+| [04-development](04-development/Kiro-Workflow.es.md) | Cómo se construyó con Kiro: specs, steering, hooks, tests |
+| [05-hackathon](05-hackathon/Requirements.es.md) | Requisitos de Kiroween, texto de Devpost, guion de la demo, vídeo, presentación |
+| [06-marketing](06-marketing/README.es.md) | Posicionamiento, plan de lanzamiento, posts para redes, kit de prensa, imágenes |
+
 ## Documentación
 
 - [Arquitectura](docs/architecture.es.md)
@@ -99,14 +110,16 @@ Tests: 39 tests de Vitest, con propiedades de fast-check para determinismo, seve
 - [Instalación](docs/installation.es.md)
 - [Validación](docs/validation.es.md)
 - [Progreso](docs/progress.es.md)
+- [Releases](RELEASING.es.md) y [changelog](CHANGELOG.md) (en inglés, se genera de los commits)
 - [Procedencia](PROVENANCE.es.md)
-- [Envío a Devpost](DEVPOST-SUBMISSION.md) (en inglés, como pide el hackathon)
+- [Envío a Devpost](05-hackathon/Devpost-Submission.es.md) (en Devpost se pega la versión en inglés)
 - Spec de Kiro: [requirements](.kiro/specs/event-crew/requirements.md), [design](.kiro/specs/event-crew/design.md), [tasks](.kiro/specs/event-crew/tasks.md)
 
 ## Relacionado
 
 - App BooHood: https://boohood.app · repo https://github.com/yoplait/boohood
-- Vídeo de demo: https://youtu.be/dyiEdwDXEoA
+- Vídeo de demo (ejecución real en Kiro Crew): [05-hackathon/video/BooHood-Event-Crew-demo.mp4](05-hackathon/video/BooHood-Event-Crew-demo.mp4)
+- Vídeo de demo de BooHood: https://youtu.be/dyiEdwDXEoA
 
 ## Licencia
 

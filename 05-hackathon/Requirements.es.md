@@ -2,7 +2,7 @@
 
 [English](Requirements.md) · **Español**
 
-BooHood Event Crew es la candidatura de Kiroween 2026 al premio extra **Best Kiro Crew App**. El proyecto principal de BooHood sigue en la categoría **Costume Contest**.
+BooHood Event Crew es la app de Kiro Crew para el premio extra **Best Kiro Crew App** de Kiroween 2026. No es un envío aparte: el envío de BooHood (categoría **Costume Contest**) enlaza este repositorio y su descripción, desde la misma cuenta de GitHub.
 
 ## Cómo cumple la candidatura con el enunciado
 

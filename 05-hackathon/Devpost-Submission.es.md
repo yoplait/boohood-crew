@@ -4,7 +4,7 @@
 
 En el formulario de Devpost se pega la versión en inglés. Esta es la misma información en español.
 
-Categoría: el proyecto BooHood sigue en **Costume Contest**. Esta candidatura opta al premio extra **Best Kiro Crew App**.
+Cómo se envía: no es un envío aparte en Devpost. Forma parte del envío de BooHood (categoría **Costume Contest**), que marca el premio extra **Best Kiro Crew App** y aporta la URL de este repositorio con este texto como descripción de la app de Crew. Los dos repositorios son de la misma cuenta de GitHub (`yoplait`), como piden las reglas.
 
 ## Enlaces
 

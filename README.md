@@ -2,6 +2,15 @@
 
 [Español](README.es.md)
 
+[![CI](https://github.com/yoplait/boohood-crew/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/yoplait/boohood-crew/actions/workflows/ci.yml)
+[![GitHub Release](https://github.com/yoplait/boohood-crew/actions/workflows/github-release.yml/badge.svg)](https://github.com/yoplait/boohood-crew/actions/workflows/github-release.yml)
+[![Latest release](https://img.shields.io/github/v/release/yoplait/boohood-crew)](https://github.com/yoplait/boohood-crew/releases/latest)
+[![License: MIT](https://img.shields.io/github/license/yoplait/boohood-crew)](LICENSE)
+[![Dependabot](https://img.shields.io/badge/dependabot-enabled-brightgreen?logo=dependabot)](.github/dependabot.yml)
+[![Kiro Crew app](https://img.shields.io/badge/Kiro%20Crew-app-7c3aed)](https://kiro.dev/docs/crew/apps/)
+[![Kiroween 2026](https://img.shields.io/badge/Kiroween-2026-ff7518)](https://kiroween.devpost.com/)
+[![Demo video](https://img.shields.io/badge/demo-YouTube-red?logo=youtube)](https://youtu.be/snnYt58QiwQ)
+
 **AI-powered community celebrations. One crew. Endless possibilities.**
 
 BooHood Event Crew is a native [Kiro Crew](https://kiro.dev/docs/crew/) app. You describe a neighbourhood celebration, press **Assemble my Crew**, and six Crew agents plan it: the menu, allergen warnings, a timeline, volunteer roles, a shopping list that fits the budget and an invitation. It extends [BooHood](https://boohood.app), our Kiroween 2026 Costume Contest entry, to every season.

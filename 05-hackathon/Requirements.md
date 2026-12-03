@@ -22,6 +22,6 @@ BooHood Event Crew is the Kiroween 2026 entry for the **Best Kiro Crew App** bon
 | --- | --- |
 | Devpost text (EN/ES; paste the English one) | [Devpost-Submission.md](Devpost-Submission.md) |
 | Demo script | [Demo-Script.md](Demo-Script.md) |
-| Demo video | `05-hackathon/video/BooHood-Event-Crew-demo.mp4` |
+| Demo video | https://youtu.be/snnYt58QiwQ (file: `05-hackathon/video/BooHood-Event-Crew-demo.mp4`) |
 | Slide deck (EN/ES, PPTX and PDF) | `05-hackathon/presentation/` |
 | Marketing kit | [06-marketing](../06-marketing/README.md) |

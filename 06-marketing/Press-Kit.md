@@ -32,7 +32,7 @@
 | Screenshots | [assets/screenshots](../assets/screenshots/01-form.png) |
 | Architecture diagram | [02-architecture/architecture.svg](../02-architecture/architecture.svg) |
 | Marketing images | `06-marketing/images/` |
-| Demo video | `05-hackathon/video/BooHood-Event-Crew-demo.mp4` |
+| Demo video | https://youtu.be/snnYt58QiwQ (file: `05-hackathon/video/BooHood-Event-Crew-demo.mp4`) |
 | Slide deck | `05-hackathon/presentation/` |
 
 ## Disclaimer (quote verbatim)

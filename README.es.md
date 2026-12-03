@@ -118,7 +118,7 @@ Tests: 39 tests de Vitest, con propiedades de fast-check para determinismo, seve
 ## Relacionado
 
 - App BooHood: https://boohood.app · repo https://github.com/yoplait/boohood
-- Vídeo de demo (ejecución real en Kiro Crew): [05-hackathon/video/BooHood-Event-Crew-demo.mp4](05-hackathon/video/BooHood-Event-Crew-demo.mp4)
+- Vídeo de demo (ejecución real en Kiro Crew): https://youtu.be/snnYt58QiwQ · archivo: [05-hackathon/video/BooHood-Event-Crew-demo.mp4](05-hackathon/video/BooHood-Event-Crew-demo.mp4)
 - Vídeo de demo de BooHood: https://youtu.be/dyiEdwDXEoA
 
 ## Licencia

@@ -2,7 +2,7 @@
 
 **English** · [Español](Social-Posts.es.md)
 
-Ready to copy. Replace `<video>` with the published video link.
+Ready to copy. Demo video: https://youtu.be/snnYt58QiwQ
 
 ## X (launch)
 
@@ -16,7 +16,7 @@ Ready to copy. Replace `<video>` with the published video link.
 1. Recipe Witch proposes the menu. Magic Shield checks every dish against the declared allergens with whole-word rules over the 14 EU allergens.
 2. The Magic Shield *agent* reviews those verdicts, but it can only keep or raise a status. A declared conflict always survives. That's a fast-check property, not a promise.
 3. Event Ghost, Shopping Goblin and Seasonal Designer then work in parallel. Portions and the budget are computed locally.
-4. Real run on Kiro Crew 0.14.1: 118.55 EUR of 250, 33 shopping items, all agents completed. Demo: `<video>`
+4. Real run on Kiro Crew 0.14.1: every agent answered in 97 s, 3 of 6 dishes flagged, about 133 EUR of 250, 27 shopping items. Demo: https://youtu.be/snnYt58QiwQ
 
 ## LinkedIn
 
@@ -26,7 +26,7 @@ Ready to copy. Replace `<video>` with the published video link.
 >
 > Built spec-first with Kiro: requirements, design, tasks, steering and hooks, 39 tests including property tests.
 >
-> Video: `<video>` · Code (MIT): github.com/yoplait/boohood-crew
+> Video: https://youtu.be/snnYt58QiwQ · Code (MIT): github.com/yoplait/boohood-crew
 
 ## dev.to (title and intro)
 

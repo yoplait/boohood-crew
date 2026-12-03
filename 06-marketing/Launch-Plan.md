@@ -31,7 +31,7 @@ Get BooHood Event Crew in front of Kiro Crew users and Kiroween judges, and get 
 
 | Asset | File |
 | --- | --- |
-| Demo video | `05-hackathon/video/BooHood-Event-Crew-demo.mp4` |
+| Demo video | https://youtu.be/snnYt58QiwQ (file: `05-hackathon/video/BooHood-Event-Crew-demo.mp4`) |
 | Slide deck | `05-hackathon/presentation/BooHood-Event-Crew-deck.en.pptx` (PDF alongside) |
 | Social card 1200×630 | `06-marketing/images/social-card.png` |
 | Square post 1080×1080 | `06-marketing/images/square-post.png` |
